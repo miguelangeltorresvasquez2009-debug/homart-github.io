@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HOMART: páginas web a tu medida. Mira ejemplos de nuestros trabajos y pide la tuya.">
+    <title>Inicio | HOMART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Outfit:wght@400;500;600;700&family=Lora:wght@500;700&family=Pacifico&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js"></script>
+    <script src="interaccion.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="shapes" aria-hidden="true">
+            <span class="shape shape--ring"></span>
+            <span class="shape shape--dot"></span>
+            <span class="shape shape--star"></span>
+            <span class="shape shape--square"></span>
+            <span class="shape shape--zig"></span>
+        </div>
+        <h1 class="brand" aria-label="HOMART"><span class="ltr" aria-hidden="true">H</span><span class="ltr" aria-hidden="true">O</span><span class="ltr" aria-hidden="true">M</span><span class="ltr" aria-hidden="true">A</span><span class="ltr" aria-hidden="true">R</span><span class="ltr" aria-hidden="true">T</span></h1>
+        <p class="hero-line">Páginas web hechas a tu medida para tu <span class="typed">negocio</span></p>
+        <p class="hero-sub">Presentaciones y páginas diseñadas para comunicar tus ideas.</p>
+        <div class="hero-cta">
+            <a class="btn" href="#muestras">Ver muestras</a>
+            <a class="btn btn--ghost" href="contacto.html">Pedir mi página</a>
+        </div>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a class="nav-brand" href="index.html"><img class="nav-logo" src="img/logo-homart.png" alt="" width="40" height="40">HOMART</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="nav-toggle__bar" aria-hidden="true"></span>
+                <span class="nav-toggle__label">Menú</span>
+            </button>
+            <ul id="menu-principal">
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="tipos.html">Tipos de página</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee"><div class="marquee__track"><span>Páginas educativas</span><span>Páginas universitarias</span><span>Páginas empresariales</span><span>Páginas informativas</span><span>Páginas personalizadas</span><span>Hechas a tu medida</span><span>Páginas educativas</span><span>Páginas universitarias</span><span>Páginas empresariales</span><span>Páginas informativas</span><span>Páginas personalizadas</span><span>Hechas a tu medida</span></div></div>
+    </div>
+
+    <main id="contenido">
+        <section class="welcome" aria-labelledby="bienvenida">
+            <div>
+                <h2 id="bienvenida">Bienvenido a HOMART</h2>
+                <p>
+                    Explora ejemplos de nuestros trabajos y conoce las opciones
+                    disponibles. Puedes visualizar las muestras en esta página
+                    y contactarnos para realizar tu pedido.
+                </p>
+                <p><a class="btn" href="tipos.html">Conoce los tipos de página</a></p>
+            </div>
+            <ul class="stats" aria-label="HOMART en números">
+                <li><strong data-count="6">6</strong> muestras para ver</li>
+                <li><strong data-count="5">5</strong> tipos de página</li>
+                <li><strong data-count="2">2</strong> formas de contacto</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="muestras">
+            <h2 id="muestras">Muestras de nuestros trabajos</h2>
+            <p>Mira cómo se ven y cómo funcionan algunas de las páginas que hemos creado. Pasa el cursor sobre cada muestra para ver un adelanto, o haz clic para verla completa.</p>
+
+            <div class="filters" role="group" aria-label="Filtrar muestras por tipo de negocio">
+                <button class="chip" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+                <button class="chip" type="button" data-filter="comida" aria-pressed="false">Comida y dulces</button>
+                <button class="chip" type="button" data-filter="tienda" aria-pressed="false">Tiendas y productos</button>
+            </div>
+
+            <div class="cards">
+                <article class="work" data-cat="comida">
+                    <a class="work__media" href="videos/chifa-mariana.mp4" data-video="videos/chifa-mariana.mp4" data-poster="img/chifa-mariana.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/chifa-mariana.jpg">
+                            <source src="videos/chifa-mariana.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>Chifa Mariana</h3>
+                    <p>Restaurante de comida chino-peruana en Pucallpa. La página muestra sus platos estrella, el horario de atención, una sección interactiva para conocer al negocio y un botón para hacer el pedido por teléfono.</p>
+                    <p><a class="link-arrow" href="videos/chifa-mariana.mp4" data-video="videos/chifa-mariana.mp4" data-poster="img/chifa-mariana.jpg">Ver el video completo</a></p>
+                </article>
+
+                <article class="work" data-cat="comida">
+                    <a class="work__media" href="videos/dulce-tentacion.mp4" data-video="videos/dulce-tentacion.mp4" data-poster="img/dulce-tentacion.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/dulce-tentacion.jpg">
+                            <source src="videos/dulce-tentacion.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>Dulce Tentación Pastelería</h3>
+                    <p>Página para una pastelería con catálogo de postres filtrable por categoría, sección de calidad y análisis FODA, y un botón de WhatsApp siempre visible para pedir al instante.</p>
+                    <p><a class="link-arrow" href="videos/dulce-tentacion.mp4" data-video="videos/dulce-tentacion.mp4" data-poster="img/dulce-tentacion.jpg">Ver el video completo</a></p>
+                </article>
+
+                <article class="work" data-cat="comida">
+                    <a class="work__media" href="videos/chocolates-noka.mp4" data-video="videos/chocolates-noka.mp4" data-poster="img/chocolates-noka.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/chocolates-noka.jpg">
+                            <source src="videos/chocolates-noka.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>Chocolates Noka</h3>
+                    <p>Marca de chocolates con sabores peruanos: aguaymanto, kiwicha, aguaje, café y maní. Incluye selector de sabores, tabla de ingredientes y contacto con código QR.</p>
+                    <p><a class="link-arrow" href="videos/chocolates-noka.mp4" data-video="videos/chocolates-noka.mp4" data-poster="img/chocolates-noka.jpg">Ver el video completo</a></p>
+                </article>
+
+                <article class="work" data-cat="tienda">
+                    <a class="work__media" href="videos/lumia-beauty.mp4" data-video="videos/lumia-beauty.mp4" data-poster="img/lumia-beauty.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/lumia-beauty.jpg">
+                            <source src="videos/lumia-beauty.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>LUMIA Beauty</h3>
+                    <p>Tienda de jabones artesanales hechos a mano. El cliente arma su pedido con contadores por producto y lo envía directamente por WhatsApp.</p>
+                    <p><a class="link-arrow" href="videos/lumia-beauty.mp4" data-video="videos/lumia-beauty.mp4" data-poster="img/lumia-beauty.jpg">Ver el video completo</a></p>
+                </article>
+
+                <article class="work" data-cat="tienda">
+                    <a class="work__media" href="videos/libreria-san-pedro.mp4" data-video="videos/libreria-san-pedro.mp4" data-poster="img/libreria-san-pedro.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/libreria-san-pedro.jpg">
+                            <source src="videos/libreria-san-pedro.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>Librería San Pedro y San Pablo</h3>
+                    <p>Sitio de librería y útiles escolares con productos por categorías, lista de pedido personalizada, preguntas frecuentes y mapa para llegar al local.</p>
+                    <p><a class="link-arrow" href="videos/libreria-san-pedro.mp4" data-video="videos/libreria-san-pedro.mp4" data-poster="img/libreria-san-pedro.jpg">Ver el video completo</a></p>
+                </article>
+
+                <article class="work" data-cat="tienda">
+                    <a class="work__media" href="videos/titanes-store.mp4" data-video="videos/titanes-store.mp4" data-poster="img/titanes-store.jpg" tabindex="-1" aria-hidden="true">
+                        <video muted loop playsinline preload="none" poster="img/titanes-store.jpg">
+                            <source src="videos/titanes-store.mp4" type="video/mp4">
+                        </video>
+                        <span class="work__play"></span>
+                        <span class="work__badge">Ver video</span>
+                    </a>
+                    <h3>Titanes Store</h3>
+                    <p>Tienda de polos y camisetas con selector de color y talla, precios claros y botón para pedir el modelo elegido por WhatsApp.</p>
+                    <p><a class="link-arrow" href="videos/titanes-store.mp4" data-video="videos/titanes-store.mp4" data-poster="img/titanes-store.jpg">Ver el video completo</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="proceso" id="proceso-seccion">
+            <h2 id="proceso">Así trabajamos</h2>
+            <p>Desde tu mensaje hasta tu página lista, en cuatro pasos. Sigue bajando y mira cómo avanza el camino.</p>
+
+            <ol class="timeline" id="timeline">
+                <li class="step">
+                    <span class="step__dot" aria-hidden="true">1</span>
+                    <div class="step__card">
+                        <span class="step__icon" aria-hidden="true">💬</span>
+                        <h3>Pedido</h3>
+                        <p>Nos cuentas tu idea por WhatsApp: qué tipo de página necesitas y cómo quieres recibirla.</p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__dot" aria-hidden="true">2</span>
+                    <div class="step__card">
+                        <span class="step__icon" aria-hidden="true">🎨</span>
+                        <h3>Diseño</h3>
+                        <p>Armamos tu página con tus colores, tu letra y tu contenido, hecha a tu medida.</p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__dot" aria-hidden="true">3</span>
+                    <div class="step__card">
+                        <span class="step__icon" aria-hidden="true">🔗</span>
+                        <h3>Link temporal <small class="step__tag">si eliges ese envío</small></h3>
+                        <p>Ves cómo quedó tu página en un link temporal y nos dices si quieres algún cambio antes de quedártela.</p>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__dot" aria-hidden="true">4</span>
+                    <div class="step__card">
+                        <span class="step__icon" aria-hidden="true">📦</span>
+                        <h3>Archivo comprimido</h3>
+                        <p>Recibes tu página completa en un archivo .zip para descargarla, guardarla y abrirla cuando quieras.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="timeline__cta"><a class="btn" href="contacto.html">Empezar mi pedido</a></p>
+        </section>
+
+        <section aria-labelledby="estilo" id="estilo-seccion">
+            <h2 id="estilo">Prueba el estilo de tu página</h2>
+            <p>Cambia el color, la letra y el modo claro u oscuro, y mira cómo se vería una página tuya. Lo que elijas viaja en tu mensaje de WhatsApp.</p>
+
+            <div class="lab">
+                <div class="lab__controls">
+                    <fieldset>
+                        <legend>Color principal</legend>
+                        <div class="swatches" id="lab-colores">
+                            <button class="swatch" type="button" data-color="Violeta" style="--sw:#6c4cf0" aria-pressed="true" aria-label="Violeta" title="Violeta"></button>
+                            <button class="swatch" type="button" data-color="Rosa" style="--sw:#d6277f" aria-pressed="false" aria-label="Rosa" title="Rosa"></button>
+                            <button class="swatch" type="button" data-color="Menta" style="--sw:#0a8068" aria-pressed="false" aria-label="Menta" title="Menta"></button>
+                            <button class="swatch" type="button" data-color="Naranja" style="--sw:#d4470a" aria-pressed="false" aria-label="Naranja" title="Naranja"></button>
+                            <button class="swatch" type="button" data-color="Azul" style="--sw:#1966cc" aria-pressed="false" aria-label="Azul" title="Azul"></button>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo de letra</legend>
+                        <div class="filters" id="lab-fuentes">
+                            <button class="chip" type="button" data-fuente="Moderna" aria-pressed="true">Moderna</button>
+                            <button class="chip" type="button" data-fuente="Elegante" aria-pressed="false">Elegante</button>
+                            <button class="chip" type="button" data-fuente="Divertida" aria-pressed="false">Divertida</button>
+                            <button class="chip" type="button" data-fuente="Técnica" aria-pressed="false">Técnica</button>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Modo</legend>
+                        <div class="filters" id="lab-modos">
+                            <button class="chip" type="button" data-modo="Claro" aria-pressed="true">☀️ Claro</button>
+                            <button class="chip" type="button" data-modo="Oscuro" aria-pressed="false">🌙 Oscuro</button>
+                        </div>
+                    </fieldset>
+                    <p class="lab__actions"><a class="btn" id="lab-usar" href="contacto.html">Usar este estilo en mi pedido</a></p>
+                    <p class="sr-only" id="lab-status" aria-live="polite"></p>
+                </div>
+
+                <div class="mock" id="lab-mock" aria-hidden="true">
+                    <div class="mock__bar"><i></i><i></i><i></i><span>tunegocio.com</span></div>
+                    <div class="mock__page">
+                        <div class="mock__nav"><strong>Tu Negocio</strong><span>Inicio</span><span>Productos</span><span>Contacto</span></div>
+                        <div class="mock__hero">
+                            <h3>Tu página, a tu manera</h3>
+                            <p>Así se vería tu marca con los colores y la letra que elijas. Cambia las opciones de la izquierda.</p>
+                            <span class="mock__btn">Pedir ahora</span>
+                        </div>
+                        <div class="mock__grid">
+                            <div class="mock__card"><span>🍰</span><b>Producto uno</b><em>S/ 12</em></div>
+                            <div class="mock__card"><span>🧁</span><b>Producto dos</b><em>S/ 8</em></div>
+                            <div class="mock__card"><span>🍪</span><b>Producto tres</b><em>S/ 5</em></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 <strong>HOMART</strong>. Todos los derechos reservados.</p>
+        <p><a href="contacto.html">Contáctanos para realizar un pedido</a></p>
+    </footer>
+
+    <!-- Visor de videos (se abre al hacer clic en una muestra) -->
+    <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+        <div class="visor__box">
+            <button class="visor__close" type="button" aria-label="Cerrar video">&#10005;</button>
+            <video class="visor__video" controls playsinline></video>
+            <div class="visor__info">
+                <h3 id="visor-titulo"></h3>
+                <p class="visor__desc"></p>
+                <div class="visor__nav">
+                    <button class="chip" type="button" data-dir="-1">&larr; Anterior</button>
+                    <button class="chip" type="button" data-dir="1">Siguiente &rarr;</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

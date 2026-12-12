@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce los tipos de páginas que puedes solicitar en HOMART.">
+    <title>Tipos de página | HOMART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js"></script>
+    <script src="interaccion.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header site-header--sub">
+        <div class="shapes" aria-hidden="true">
+            <span class="shape shape--ring"></span>
+            <span class="shape shape--dot"></span>
+            <span class="shape shape--star"></span>
+            <span class="shape shape--square"></span>
+            <span class="shape shape--zig"></span>
+        </div>
+        <h1 class="brand" aria-label="HOMART"><span class="ltr" aria-hidden="true">H</span><span class="ltr" aria-hidden="true">O</span><span class="ltr" aria-hidden="true">M</span><span class="ltr" aria-hidden="true">A</span><span class="ltr" aria-hidden="true">R</span><span class="ltr" aria-hidden="true">T</span></h1>
+        <h2 class="page-title">Tipos de página</h2>
+        <p class="page-sub">Encuentra el formato que necesitas para tu proyecto.</p>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a class="nav-brand" href="index.html"><img class="nav-logo" src="img/logo-homart.png" alt="" width="40" height="40">HOMART</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="nav-toggle__bar" aria-hidden="true"></span>
+                <span class="nav-toggle__label">Menú</span>
+            </button>
+            <ul id="menu-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tipos.html" aria-current="page">Tipos de página</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section aria-labelledby="catalogo">
+            <h2 id="catalogo">¿Qué tipo de página deseas comprar?</h2>
+            <p>Elige una o varias opciones, mira qué incluye cada una y pídenos información. Personaliza los nombres y descripciones según tu catálogo real.</p>
+
+            <div class="cards">
+                <article class="type" data-tipo="Páginas educativas">
+                    <div class="type__icon" aria-hidden="true">🎓</div>
+                    <h3>Páginas educativas</h3>
+                    <p>Material visual para temas escolares, exposiciones y actividades educativas.</p>
+                    <div class="type__more" id="mas-edu"><div><ul><li>Ideal para tareas, clases y exposiciones</li><li>Contenido claro y fácil de recorrer</li><li>Se adapta al tema que necesites</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-edu">Ver qué incluye</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?tipo=Páginas%20educativas">Consultar por este tipo de página</a></p>
+                </article>
+
+                <article class="type" data-tipo="Páginas universitarias">
+                    <div class="type__icon" aria-hidden="true">📚</div>
+                    <h3>Páginas universitarias</h3>
+                    <p>Diseños para exposiciones, proyectos, investigaciones y presentaciones académicas.</p>
+                    <div class="type__more" id="mas-uni"><div><ul><li>Pensadas para proyectos e investigaciones</li><li>Orden y estilo para presentar ante un jurado</li><li>Se adapta a tu carrera o curso</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-uni">Ver qué incluye</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?tipo=Páginas%20universitarias">Consultar por este tipo de página</a></p>
+                </article>
+
+                <article class="type" data-tipo="Páginas empresariales">
+                    <div class="type__icon" aria-hidden="true">🏢</div>
+                    <h3>Páginas empresariales</h3>
+                    <p>Contenido visual para presentar negocios, servicios, propuestas e informes.</p>
+                    <div class="type__more" id="mas-emp"><div><ul><li>Para mostrar tu negocio y tus servicios</li><li>Ideal para propuestas e informes</li><li>Con tus colores y tu estilo de marca</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-emp">Ver qué incluye</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?tipo=Páginas%20empresariales">Consultar por este tipo de página</a></p>
+                </article>
+
+                <article class="type" data-tipo="Páginas informativas">
+                    <div class="type__icon" aria-hidden="true">💡</div>
+                    <h3>Páginas informativas</h3>
+                    <p>Diseños organizados para explicar temas, compartir información o presentar contenidos.</p>
+                    <div class="type__more" id="mas-inf"><div><ul><li>Para explicar un tema paso a paso</li><li>Información ordenada y fácil de leer</li><li>Perfectas para compartir con muchas personas</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-inf">Ver qué incluye</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?tipo=Páginas%20informativas">Consultar por este tipo de página</a></p>
+                </article>
+
+                <article class="type" data-tipo="Páginas personalizadas">
+                    <div class="type__icon" aria-hidden="true">✨</div>
+                    <h3>Páginas personalizadas</h3>
+                    <p>Cuéntanos qué necesitas y podremos conversar sobre una propuesta adaptada a tu idea.</p>
+                    <div class="type__more" id="mas-per"><div><ul><li>Partimos de tu idea</li><li>Conversamos la propuesta contigo</li><li>Hecha totalmente a tu medida</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-per">Ver qué incluye</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?tipo=Páginas%20personalizadas">Solicitar información</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="envios">
+            <h2 id="envios">Tipos de envíos</h2>
+            <p>Elige cómo quieres recibir tu página ya terminada. Tenemos 2 métodos: pasa el cursor sobre cada uno para ver cómo funciona.</p>
+
+            <div class="cards">
+                <article class="type envio" data-envio="Archivo comprimido">
+                    <div class="type__icon" aria-hidden="true">📦</div>
+                    <h3>Archivo comprimido</h3>
+                    <p>Recibes tu página completa dentro de un solo archivo comprimido (.zip) 
+                        para descargarlo y guardarlo Se necesita USB, laptop o computadora 
+                        para descagarlo el archivo de forma permanente y sencilla.</p>
+                    <div class="envio__flow" aria-hidden="true"><span>Tu pedido</span><i>→</i><span>📦 .zip</span><i>→</i><span>Lo descargas</span></div>
+                    <div class="type__more" id="mas-zip"><div><ul><li>Todo tu trabajo en un solo archivo</li><li>Lo descargas y lo descomprimes</li><li>Lo guardas y lo abres cuando quieras</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-zip">Ver cómo funciona</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?envio=Archivo%20comprimido">Elegir este envío en Contacto</a></p>
+                </article>
+
+                <article class="type envio" data-envio="Link temporal + archivo comprimido permanente">
+                    <div class="type__icon" aria-hidden="true">🔗</div>
+                    <h3>Link temporal + archivo comprimido permanente</h3>
+                    <p>Primero ves tu página en un link temporal acceso en cual quier dipositivo publico en tiempo real,
+                         tiempo limitado Semanal/Mensual para empresas.</p>
+                    <div class="envio__flow" aria-hidden="true"><span>Tu pedido</span><i>→</i><span>🔗 Link temporal</span><i>→</i><span>📦 .zip permanente</span></div>
+                    <div class="type__more" id="mas-link"><div><ul><li>Un link temporal para ver cómo quedó tu página</li><li>Revisas todo antes de quedarte con el archivo</li><li>El archivo comprimido es el que te queda de forma permanente</li></ul></div></div>
+                    <div class="type__actions">
+                        <button class="chip type__more-btn" type="button" aria-expanded="false" aria-controls="mas-link">Ver cómo funciona</button>
+                        <button class="chip type__pick" type="button" aria-pressed="false">Elegir</button>
+                    </div>
+                    <p><a class="link-arrow" href="contacto.html?envio=Link%20temporal%20%2B%20archivo%20comprimido%20permanente">Elegir este envío en Contacto</a></p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 <strong>HOMART</strong>. Todos los derechos reservados.</p>
+        <p><a href="contacto.html">Contáctanos para realizar un pedido</a></p>
+    </footer>
+</body>
+</html>
